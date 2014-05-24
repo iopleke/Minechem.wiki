@@ -21,7 +21,7 @@ That said, altering code in one place have unexpected effects on other areas at 
 * If the item or block is used in any recipes, make sure the derivative recipe(s) display properly.
 
 ## Localization
-* If adding an item, ensure that the appropriate entry is added in the en_US language file. Efforts should be made to update the other language files as well, however the English language entry is absolutely required.
+* If adding an item, ensure that the appropriate entry is added in the en_US language file. (Efforts should be made to update the other language files. However, the English language entry is _absolutely_ required).
 * If changing an item or language entry, ensure that the change shows up ingame.
 
 ## World
