@@ -28,3 +28,13 @@ That said, altering code in one place have unexpected effects on other areas at 
 * Check to make sure that the world saves properly.
 * Check to make sure that the world loads properly.
 * Create a world using a previous version of the mod, and ensure it loads properly. 
+
+## Debugging
+* All non-temporary debugging code is placed inside a check for the "Settings.DebugMode" boolean.
+
+## Code Formatting
+Code formatting can be a touchy subject. Personally, I like it to be simple and readable. That said, there's a few things that I'm going to request. 
+* Use brackets when coding if/else/while/for/etc.
+* Name variables descriptively (pull requests with par1/par2Str/par3int in changed code will be rejected).
+* Indent in a sane manner.
+* Comment your code when doing something that isn't obvious or straightforward.
