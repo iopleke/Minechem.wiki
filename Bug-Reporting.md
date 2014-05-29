@@ -23,5 +23,8 @@ Adding this stuff can make my job a lot easier. It's not required, but better bu
 ## Feedback
 Often times, I'll have questions about the problem you report. Keep an eye on your bug report, because if I have a question, and you don't reply for a month, the bug may not get fixed until after you reply.
 
+## Contact
+Questions, comments, confusion, need to check if something is how it's supposed to be? I hang out in the Esper.net #minechem channel, and you're welcome to drop by and chat. I'm always connected, but my timezone is GMT-8, so if I don't respond immediately, it may be because I'm sleeping or at work. Ping me (by saying my full username) and I'll get back to you as soon as I check IRC again.
+
 ## Patience
 This is the hardest bit to ask for. I'm a mod developer in my spare time, and while I try to respond immediately when bugs get reported, sometimes it's a couple of days before I get to it. I work full time, have a family, and occasionally I just need a break from coding. If I haven't responded to your bug report in a week or so, feel free to ping me on Twitter.
