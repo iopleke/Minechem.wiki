@@ -27,4 +27,4 @@ Often times, I'll have questions about the problem you report. Keep an eye on yo
 Questions, comments, confusion, need to check if something is how it's supposed to be? I hang out in the Esper.net #minechem channel, and you're welcome to drop by and chat. I'm always connected, but my timezone is GMT-8, so if I don't respond immediately, it may be because I'm sleeping or at work. Ping me (by saying my full username) and I'll get back to you as soon as I check IRC again.
 
 ## Patience
-This is the hardest bit to ask for. I'm a mod developer in my spare time, and while I try to respond immediately when bugs get reported, sometimes it's a couple of days before I get to it. I work full time, have a family, and occasionally I just need a break from coding. If I haven't responded to your bug report in a week or so, feel free to ping me on Twitter.
+I'm a mod developer in my spare time, and I do my best to respond immediately when bugs get reported. That said, I have a job and a life outside of Minecraft. Any bug that gets reported will get fixed eventually, as long as enough information is included.
