@@ -17,8 +17,11 @@ Once you know it's a bug, there's a couple of things that I absolutely must have
 
 ## Helpful additions
 Adding this stuff can make my job a lot easier. It's not required, but better bug reports means a faster response from me.
-* Screenshot(s) of the problem
+* Screenshot(s) of the problem, ideally inline. To put a screenshot inline, use this code: 
+  * `![screenshot title](http://link.to/the/screenshot.jpg`
 * World save file (zipped/tarballed, please!) with the problem
+* Use links! If you have extra information, like a tool you used to find the problem, use the following code to make a link: 
+  * `[text to display](http://the.link.to/your/tool/or/other/internet/resource`
 
 ## Feedback
 Often times, I'll have questions about the problem you report. Keep an eye on your bug report, because if I have a question, and you don't reply for a month, the bug may not get fixed until after you reply.
