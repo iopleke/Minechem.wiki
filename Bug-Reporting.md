@@ -14,6 +14,7 @@ Once you know it's a bug, there's a couple of things that I absolutely must have
 * Steps to reproduce. If I can't reproduce it, I can't fix it. I say this more than once because it's one of the more important bits.
 * What version of Minechem are you running?
 * Was there a crash? If so, I need the crashlog and your Forge log.
+* Use [Pastebin](http://pastebin.com/) or some other text paste site for your crashlog/Forge log. Pasting the full text into a ticket can make it hard to read.
 
 ## Helpful additions
 Adding this stuff can make my job a lot easier. It's not required, but better bug reports means a faster response from me.
