@@ -3,6 +3,7 @@ Developers love bug reports. It means you found something wrong, and want to hel
 ## Is it a bug?
 The first step in submitting a good bug report is making sure it's actually a bug with Minechem. This seems like a no-brainer, but there's a lot of bugs that get reported which have very little to do with Minechem. Check the following to help make sure you don't report invalid bugs:
 * Can you reproduce it? A bug that can't be reproduced, can't be fixed.
+  * If you can reproduce it, you've got to tell me the steps to reproduce it. Knowing that there is a bug out there that I can't fix because I can't find it is really frustrating for me.
 * Can it be reproduced with *just* Minechem installed? Frequently, mods will conflict with eachother in one way or another. 
 * If the bug has to do with another mod, removing all unnecessary mods ensures that there's no conflict.
 
@@ -12,6 +13,12 @@ Normally, I don't recommend using dev builds, but when you run into a bug, pleas
 ## Basic requirements
 Once you know it's a bug, there's a couple of things that I absolutely must have. Reports without these will normally not get fixed, because there simply isn't enough information.
 * Steps to reproduce. If I can't reproduce it, I can't fix it. I say this more than once because it's one of the more important bits.
+  * Steps to reproduce should be specific. 
+  * If the bug involves multiple steps, be specific with all of them.
+  * Here's some examples:
+    * "When I right click on block Y, my client crashes."
+    * "Using item X from someOtherMod (version 1.2.3.4) to pick up block Y makes it lose all items from the inventory"
+    * "If I place block X next to block Y when sneaking, all nearby sand turns into lava"
 * What version of Minechem are you running?
 * Was there a crash? If so, I need the crashlog and your Forge log.
   * Use [Pastebin](http://pastebin.com/) or some other text paste site for your crashlog/Forge log. Pasting the full text into a ticket can make it hard to read.
