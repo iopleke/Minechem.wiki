@@ -4,7 +4,9 @@ Developers love bug reports. It means you found something wrong, and want to hel
 The first step in submitting a good bug report is making sure it's actually a bug with Minechem. This seems like a no-brainer, but there's a lot of bugs that get reported which have very little to do with Minechem, or have more to do with someone's particular play style. Check the following to help make sure you don't report invalid bugs:
 * Can you reproduce it? A bug that can't be reproduced, can't be fixed.
   * If you can reproduce it, you've got to tell me the steps to reproduce it. Knowing that there is a bug out there that I can't fix because I can't find it is really frustrating for me.
-* Can it be reproduced with *just* Minechem installed (or Minechem and a conflicting mod)? Frequently, mods will conflict with eachother in one way or another. 
+* Can it be reproduced with *just* Minechem (or Minechem and the relevant mods) installed? 
+  * Frequently, mods will conflict with eachother in one way or another. Knowing specifically what mods are involved goes a long way towards helping me fix a bug.
+  * If you're running a modpack, please tell me which one, and what version. Saying "I'm running that one FTB modpack" doesn't help me. Saying "I'm running Resonant Rise 2.9.2.3 with no custom options" is extremely helpful.
 * Is it actually something broken, or does it have more to do with your playstyle or another mod that behaves weirdly?
   * If you have an idea for making the mod "better", I'm all ears...but I may disagree, and reserve the right to say "no" to any feature request.
   * I can't promise 100% compatibility with all mods. Some stuff is just gonna break. That said, I'll do my best to make sure that game-breaking stuff gets patched somehow.
