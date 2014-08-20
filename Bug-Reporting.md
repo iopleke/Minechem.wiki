@@ -26,13 +26,14 @@ Once you know it's a bug, there's a couple of things that I absolutely must have
     * "If I place block X next to block Y when sneaking, all nearby sand turns into lava"
 * What version of Minechem are you running?
 * Was there a crash? If so, I need the crashlog and your Forge log.
-  * Use [Pastebin](http://pastebin.com/) or some other text paste site for your crashlog/Forge log. Pasting the full text into a ticket can make it hard to read.
+  * Use [Pastebin](http://pastebin.com/) or some other text paste site for your crashlog/Forge log or any config files (don't use screenshots for text files please!). Pasting the full text into a ticket can make it hard to read.
 
 ## Helpful additions
 Adding this stuff can make my job a lot easier. It's not required, but better bug reports means a faster response from me.
 * Screenshot(s) of the problem, ideally inline. To put a screenshot inline, use this code: 
   * `![screenshot title](http://link.to/the/screenshot.jpg`
   * Use [Lightshot](http://app.prntscr.com/) or [Screencloud](https://screencloud.net/) for easy screenshot uploading.
+  * Please do **not** use screenshots for text!
 * World save file (zipped/tarballed, please!)
 * Use links! If you have extra information, like a tool you used to find the problem, use the following code to make a link: 
   * `[text to display](http://the.link.to/your/tool/or/other/internet/resource`
