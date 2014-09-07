@@ -1,4 +1,6 @@
-Developers love bug reports. It means you found something wrong, and want to help make the mod better. That said, an incomplete or imprecise bug report can be incredibly frustrating. Here's some general guidelines to help you write clear, concise, and useful bug reports. Please read through these before reporting a new bug on the [issue tracker](https://github.com/jakimfett/MineChem/issues/new).
+Developers love bug reports. It means you found something wrong, and want to help make the mod better. That said, an incomplete or imprecise bug report can be incredibly frustrating. Here's some general guidelines to help you write clear, concise, and useful bug reports. 
+
+Please read through these before reporting a new bug on the [issue tracker](https://github.com/jakimfett/MineChem/issues/new).
 
 ## Is it a bug?
 The first step in submitting a good bug report is making sure it's actually a bug with Minechem. This seems like a no-brainer, but there's a lot of bugs that get reported which have very little to do with Minechem, or have more to do with someone's particular play style. Check the following to help make sure you don't report invalid bugs:
@@ -27,6 +29,7 @@ Once you know it's a bug, there's a couple of things that I absolutely must have
 * What version of Minechem are you running?
 * Was there a crash? If so, I need the crashlog and your Forge log.
   * Use [Pastebin](http://pastebin.com/) or some other text paste site for your crashlog/Forge log or any config files (don't use screenshots for text files please!). Pasting the full text into a ticket can make it hard to read.
+* One bug per report. If you report multiple problems on a single issue report, it's often easy to get them mixed up or have partial fixes.
 
 ## Helpful additions
 Adding this stuff can make my job a lot easier. It's not required, but better bug reports means a faster response from me.
