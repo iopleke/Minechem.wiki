@@ -30,6 +30,7 @@ Once you know it's a bug, there's a couple of things that I absolutely must have
 * Was there a crash? If so, I need the crashlog and your Forge log.
   * Use [Pastebin](http://pastebin.com/) or some other text paste site for your crashlog/Forge log or any config files (don't use screenshots for text files please!). Pasting the full text into a ticket can make it hard to read.
 * One bug per report. If you report multiple problems on a single issue report, it's often easy to get them mixed up or have partial fixes.
+* Name it descriptively. An issue called "BROKEN!!!11" or "lots of buggggsss" isn't helpful. One named "Polytool right click crash" or "Decomposer upgrade request" is much better.
 
 ## Helpful additions
 Adding this stuff can make my job a lot easier. It's not required, but better bug reports means a faster response from me.
