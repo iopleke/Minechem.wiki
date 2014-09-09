@@ -17,7 +17,7 @@ eg. RecipeAPI.addSynthesisRecipe(myItemStack, false, 3000, "3 C", "2 ethanol")
 
 For a shaped recipe you can use a blank string to leave a gap, order is top left to bottom right
 
-eg. RecipeAPI.addSynthesisRecipe(myItemStack, true, 3000, "C", "C", "C", "", "ethanol", "", "", "ethanol", "")
+eg. RecipeAPI.addSynthesisRecipe(myItemStack, true, 3000, "1 C", "1 C", "1 C", "", "1 ethanol", "", "", "1 ethanol", "")
 
 The recipe will be following
 
