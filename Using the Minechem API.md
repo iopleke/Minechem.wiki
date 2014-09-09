@@ -1,6 +1,7 @@
 ## Adding a decomposing recipe
 RecipeAPI.addDecompositionRecipe(ItemStack input, String... outputs)<br />
-The outputs are parsed as "amount symbol", you can add multiple outputs.<br />
+The outputs are parsed as "amount symbol", you can add multiple outputs.
+You can find a list of all elements and there symbol and a list of molecules on this wiki.<br />
 eg. RecipeAPI.addDecompositionRecipe(myItemStack, "3 C", "2 ethanol")<br />
 The method also returns a bool if your recipe was added or not.<br />
 
