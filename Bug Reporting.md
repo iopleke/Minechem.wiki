@@ -9,6 +9,8 @@ The first step in submitting a good bug report is making sure it's actually a bu
 * Can it be reproduced with *just* Minechem (or Minechem and the relevant mods) installed? 
   * Frequently, mods will conflict with eachother in one way or another. Knowing specifically what mods are involved goes a long way towards helping me fix a bug.
   * If you're running a modpack, please tell me which one, and what version. Saying "I'm running that one FTB modpack" doesn't help me. Saying "I'm running Resonant Rise 2.9.2.3 with no custom options" is extremely helpful.
+    * If you're running a custom modpack with more than three or four mods, you **must** identify which mods are causing the issue. If you don't identify the cause, it's nearly impossible for us to fix.
+    * Linking to a long list of all the mods in your pack isn't helpful. Figure out what mods cause it (or at least narrow it down to less than 10 mods), and report that.
 * Is it actually something broken, or does it have more to do with your playstyle or another mod that behaves weirdly?
   * If you have an idea for making the mod "better", I'm all ears...but I may disagree, and reserve the right to say "no" to any feature request.
   * I can't promise 100% compatibility with all mods. Some stuff is just gonna break. That said, I'll do my best to make sure that game-breaking stuff gets patched somehow.
@@ -27,8 +29,10 @@ Once you know it's a bug, there's a couple of things that I absolutely must have
     * "Using item X from someOtherMod (version 1.2.3.4) to pick up block Y makes it lose all items from the inventory"
     * "If I place block X next to block Y when sneaking, all nearby sand turns into lava"
 * What version of Minechem are you running?
-* Was there a crash? If so, I need the crashlog and your Forge log.
-  * Use [Pastebin](http://pastebin.com/) or some other text paste site for your crashlog/Forge log or any config files (don't use screenshots for text files please!). Pasting the full text into a ticket can make it hard to read.
+* Was there a crash? If so, I need the (vanilla) crashlog and your Forge log.
+  * Use [Pastebin](http://pastebin.com/) or some other text paste site for your crashlog/Forge log or any config files (don't use screenshots for text files please!). 
+  * Pasting the full text into a ticket can make it hard to read.
+  * Using non-vanilla logs (eg, MultiMC) makes it **more** difficult to track down a bug. If we need more info, we'll ask.
 * One bug per report. If you report multiple problems on a single issue report, it's often easy to get them mixed up or have partial fixes.
 * Name it descriptively. An issue called "BROKEN!!!11" or "lots of buggggsss" isn't helpful. One named "Polytool right click crash" or "Decomposer upgrade request" is much better.
 
