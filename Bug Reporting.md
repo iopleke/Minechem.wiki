@@ -30,6 +30,7 @@ Once you know it's a bug, there's a couple of things that I absolutely must have
     * "If I place block X next to block Y when sneaking, all nearby sand turns into lava"
 * What version of Minechem are you running?
 * Was there a crash? If so, I need the (vanilla) crashlog and your Forge log.
+  * Enable debugMode in the config. This prints extra information to the logs, and helps us figure out what is going on.
   * Use [Pastebin](http://pastebin.com/) or some other text paste site for your crashlog/Forge log or any config files (don't use screenshots for text files please!). 
   * Pasting the full text into a ticket can make it hard to read.
   * Using non-vanilla logs (eg, MultiMC) makes it **more** difficult to track down a bug. If we need more info, we'll ask.
