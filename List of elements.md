@@ -1,6 +1,6 @@
 ## Elements (Symbol - Descriptive name)
 ![Minechem Periodic table](http://puu.sh/d0Of9/7b6259990e.png)
-from https://en.wikipedia.org/wiki/Periodic_table/<br />
+from https://en.wikipedia.org/wiki/Periodic_table<br />
 
 H - Hydrogen<br />
 He - Helium<br />
