@@ -17,7 +17,7 @@ The first step in submitting a good bug report is making sure it's actually a bu
 * If the bug has to do with another mod, removing all unnecessary mods ensures that there's no conflict.
 
 ## Are you running the latest version?
-Normally, I don't recommend using dev builds, but when you run into a bug, please check to see if it's still a problem in the latest released dev build. You could also try using the [latest build from Jenkins](http://jenkins.jakimfett.com/build/), but those tend to be unstable at times. Making sure that any dependencies are up to date is a good idea too.
+Normally, I don't recommend using dev builds, but when you run into a bug, please check to see if it's still a problem in the latest released dev build. You could also try using the [latest build from Jenkins](http://jenkins.jakimfett.com/), but those tend to be unstable at times. Making sure that any dependencies are up to date is a good idea too.
 
 ## Basic requirements
 Once you know it's a bug, there's a couple of things that I absolutely must have. Reports without these will normally not get fixed, because there simply isn't enough information.
