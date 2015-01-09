@@ -7,7 +7,7 @@ The method also returns a bool if your recipe was added or not.<br />
 
 
 ## Adding a synthesis recipe
-addSynthesisRecipe(ItemStack output, boolean shaped, int energyCost, String... inputs)<br />
+Synthesiser.addRecipe(ItemStack output, boolean shaped, int energyCost, String... inputs)<br />
 The inputs are parsed the same way outputs in decomposing are parsed<br />
 eg. Synthesiser.addRecipe(myItemStack, false, 3000, "3 C", "2 ethanol")
 
