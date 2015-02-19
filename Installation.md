@@ -18,20 +18,30 @@ You don't have to own a copy of Minecraft to play with mods, but for the purpose
 
 You'll need to [download the Minecraft launcher](https://minecraft.net/download) from the Minecraft website. I recommend putting it on your desktop, but you can put it wherever you want. Once the launcher is downloaded, double click on it to run Minecraft.
 
-Step 2: Logging in for the first time
+Step 2: Logging in and selecting Minecraft version
 =====================================
 <table style="border:none;">
 <tr>
-<td width="200px"><a href="http://pics.jakimfett.com/minecraft_login.png" target="_blank"><img src="http://pics.jakimfett.com/minecraft_login.png" width="230"></a></td>
+<td width="200px"><a href="http://pics.jakimfett.com/minecraft_login.png" target="_blank"><img src="http://pics.jakimfett.com/minecraft_login.png"></a></td>
 <td>When you run the Minecraft launcher for the first time, you'll get a screen with the login form in the middle.
 <br/><br/>
 Put in your username and password, and click "Log In". You'll be presented with the Minecraft home screen, where you can see recent Minecraft news, change your settings, and edit your profile.</td>
 </tr>
 <tr>
-<td width="200px"><a href="http://pics.jakimfett.com/minecraft_edit_profile.png" target="_blank"><img src="http://pics.jakimfett.com/minecraft_edit_profile.png" width="230"></a></td>
+<td width="200px"><a href="http://pics.jakimfett.com/minecraft_edit_profile.png" target="_blank"><img src="http://pics.jakimfett.com/minecraft_edit_profile.png"></a></td>
 <td>To play modded Minecraft, you actually need to edit your Minecraft profile (or set up a new one). 
 <br/><br/>
 To do this, click "Edit Profile" on the bottom left side of the home screen (Don't worry if the profile name is slightly different than the image).</td>
+</tr>
+<tr>
+<td width="200">
+<a href="http://pics.jakimfett.com/minecraft_version_selection.png" target="_blank"><img src="http://pics.jakimfett.com/minecraft_version_selection.png"/></a>
+</td>
+<td>
+In the "Version Selection" section, click the dropdown and select "release 1.7.10". You can change the profile name if you'd like, and then click "Save Profile" in the lower right corner.
+<br/><br/>
+After saving the profile, click the big "Play" button on the home screen.
+</td>
 </tr>
 </table> 
  
