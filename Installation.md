@@ -18,7 +18,7 @@ You don't have to own a copy of Minecraft to play with mods, but for the purpose
 
 You'll need to [download the Minecraft launcher](https://minecraft.net/download) from the Minecraft website. I recommend putting it on your desktop, but you can put it wherever you want. Once the launcher is downloaded, double click on it to run Minecraft.
 
-Step 2: Logging in and selecting Minecraft version
+Step 2: Setting the Minecraft version
 =====================================
 <table style="border:none;">
 <tr>
