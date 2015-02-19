@@ -45,7 +45,7 @@ After saving the profile, click the big "Play" button on the home screen. Once M
 </tr>
 </table>
 
-Step 4: Instal Forge
+Step 4: Install Forge
 ========================
 To install Forge, go to the [Minecraft Forge download page](http://files.minecraftforge.net/) and download the "1.7.10-Recommended" installer. If you're on Windows, you can get the "Installer-Win" file, otherwise just get the normal Java installer.
 
