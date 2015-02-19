@@ -20,8 +20,18 @@ You'll need to [download the Minecraft launcher](https://minecraft.net/download)
 
 Step 2: Logging in for the first time
 =====================================
-![Right-aligned image](http://pics.jakimfett.com/minecraft_login.png) When you run the Minecraft launcher for the first time, you'll get a screen with the login form in the middle.
-
-Put in your username and password, and click "Log In". You'll be presented with the Minecraft home screen, where you can see recent Minecraft news, change your settings, and edit your profile.
-
-![Left-aligned image](http://pics.jakimfett.com/minecraft_edit_profile.png) To play modded Minecraft, you actually need to edit your Minecraft profile (or set up a new one). To do this, click "Edit Profile" on the bottom left side of the home screen (Don't worry if the profile name is slightly different than the image).
+<table style="border:none;">
+<tr>
+<td width="200px"><a href="http://pics.jakimfett.com/minecraft_login.png" target="_blank"><img src="http://pics.jakimfett.com/minecraft_login.png" width="230"></a></td>
+<td>When you run the Minecraft launcher for the first time, you'll get a screen with the login form in the middle.
+<br/><br/>
+Put in your username and password, and click "Log In". You'll be presented with the Minecraft home screen, where you can see recent Minecraft news, change your settings, and edit your profile.</td>
+</tr>
+<tr>
+<td width="200px"><a href="http://pics.jakimfett.com/minecraft_edit_profile.png" target="_blank"><img src="http://pics.jakimfett.com/minecraft_edit_profile.png" width="230"></a></td>
+<td>To play modded Minecraft, you actually need to edit your Minecraft profile (or set up a new one). 
+<br/><br/>
+To do this, click "Edit Profile" on the bottom left side of the home screen (Don't worry if the profile name is slightly different than the image).</td>
+</tr>
+</table> 
+ 
