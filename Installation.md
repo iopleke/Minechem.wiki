@@ -40,8 +40,17 @@ To do this, click "Edit Profile" on the bottom left side of the home screen (Don
 <td>
 In the "Version Selection" section, click the dropdown and select "release 1.7.10". You can change the profile name if you'd like, and then click "Save Profile" in the lower right corner.
 <br/><br/>
-After saving the profile, click the big "Play" button on the home screen.
+After saving the profile, click the big "Play" button on the home screen. Once Minecraft 1.7.10 loads, you can close it immediately. All that was needed was for Minecraft to download the v1.7.10 game files for our next step.
 </td>
 </tr>
-</table> 
+</table>
+
+Step 3: Installing Forge
+========================
+To install Forge, go to the [Minecraft Forge download page](http://files.minecraftforge.net/) and download the "1.7.10-Recommended" installer. If you're on Windows, you can get the "Installer-Win" file, otherwise just get the normal Java installer.
+
+Run the Forge installer. It'll ask you where you want to put the files, but it should default to your %APPDATA%/.minecraft directory so don't change it unless you know what you're doing.
+
+Now, run the Minecraft launcher again. You should have a "Forge" profile in your dropdown menu in the lower left. Make sure it's selected, then click the "Play" button again. If Minecraft loads and you see a Forge version number in the lower left corner, you're ready to install Minechem!
+<a href="http://pics.jakimfett.com/minecraft_forge_loaded.png" target="_blank"><img src="http://pics.jakimfett.com/minecraft_forge_loaded.png" align="center"></a>
  
