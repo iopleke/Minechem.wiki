@@ -13,4 +13,4 @@ If you've got the CoFHCore for another mod (such as Thermal Expansion), you don'
 Step 3: Installing Minechem
 ========================
 Once you've downloaded Minechem, simply place the file in your %APPDATA%/.minecraft/mods folder (along with the CoFHLib if necessary), and you're done!
-![](http://pics.jakimfett.com/minecraft_minechem_loaded.png)
+<a href="http://pics.jakimfett.com/minecraft_minechem_loaded.png" target="_blank"><img src="http://pics.jakimfett.com/minecraft_minechem_loaded.png" align="center"></a>
