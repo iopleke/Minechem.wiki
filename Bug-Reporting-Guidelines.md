@@ -33,7 +33,7 @@ Once you know it's a bug, there's a couple of things that I absolutely must have
   * Enable debugMode in the config. This prints extra information to the logs, and helps us figure out what is going on.
   * Use [Pastebin](http://pastebin.com/) or some other text paste site for your crashlog/Forge log or any config files (don't use screenshots for text files please!). 
   * Pasting the full text into a ticket can make it hard to read.
-  * Using non-vanilla logs (eg, MultiMC) makes it **more** difficult to track down a bug. If we need more info, we'll ask.
+  * If you're using a non-vanilla launcher, (eg, [MultiMC](https://github.com/MultiMC/MultiMC5/wiki/Providing-crash-reports)) I still need the **vanilla crash log**. If I need more info, I'll ask.
 * One bug per report. If you report multiple problems on a single issue report, it's often easy to get them mixed up or have partial fixes.
 * Name it descriptively. An issue called "BROKEN!!!11" or "lots of buggggsss" isn't helpful. One named "Polytool right click crash" or "Decomposer upgrade request" is much better.
 
