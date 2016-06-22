@@ -9,7 +9,7 @@ Important info:
  * First [github commit](https://github.com/perky/Minechem/commit/7bd3f6c7c7826e07e729117b715a5f6b581eb04f)?
 * MineChem 2, also by ljdp
  * [MCF thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1287237)
-* MineChem 3/4, by Rush12 and/or MFernflower and/or Rushmead (?)
+* MineChem 3/4, by Rushmead and/or MFernflower
  * [MCF thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1288304)
  * Partial [github repo](https://github.com/AngleWyrm/Minechem3)
  * First v3 [commit](https://github.com/pixlepix/MineChem/commit/432ca4d4ff6e258a22251c203cb1d077e250855f)?
