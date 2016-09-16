@@ -1,6 +1,6 @@
 Developers love bug reports. It means you found something wrong, and want to help make the mod better. That said, an incomplete or imprecise bug report can be incredibly frustrating. Here's some general guidelines to help you write clear, concise, and useful bug reports. 
 
-Please read through these before reporting a new bug on the [issue tracker](https://github.com/jakimfett/MineChem/issues/new).
+Please read through these before reporting a new bug on the [issue tracker](https://github.com/iopleke/MineChem/issues/new).
 
 ## Is it a bug?
 The first step in submitting a good bug report is making sure it's actually a bug with Minechem. This seems like a no-brainer, but there's a lot of bugs that get reported which have very little to do with Minechem, or have more to do with someone's particular play style. Check the following to help make sure you don't report invalid bugs:
@@ -41,12 +41,12 @@ Once you know it's a bug, there's a couple of things that I absolutely must have
 ## Helpful additions
 Adding this stuff can make my job a lot easier. It's not required, but better bug reports means a faster response from me.
 * Screenshot(s) of the problem, ideally inline. To put a screenshot inline, use this code: 
-  * `![screenshot title](http://link.to/the/screenshot.jpg`
+  * `![screenshot title](http://link.to/the/screenshot.jpg)`
   * Use [Lightshot](http://app.prntscr.com/) or [Screencloud](https://screencloud.net/) for easy screenshot uploading.
   * Please do **not** use screenshots for text!
 * World save file (zipped/tarballed, please!)
 * Use links! If you have extra information, like a tool you used to find the problem, use the following code to make a link: 
-  * `[text to display](http://the.link.to/your/tool/or/other/internet/resource`
+  * `[text to display](http://the.link.to/your/tool/or/other/internet/resource)`
 
 ## Feedback
 Often times, I'll have questions about the problem you report. Keep an eye on your bug report, because if I have a question, and you don't reply for a month, the bug may not get fixed until after you reply.
