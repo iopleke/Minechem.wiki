@@ -1,8 +1,8 @@
-If you've already [installed Minecraft and Forge](https://github.com/jakimfett/Minechem/wiki/Installing-Minecraft-and-Forge), you should be able to simply drop the Minechem mod file into your "mods" folder.
+If you've already [[installed Minecraft and Forge|Installing Minecraft and Forge]], you should be able to simply drop the Minechem mod file into your "mods" folder.
 
 Step 1: Getting Minechem
 ========================
-To download Minechem, visit the CurseForge [Minechem download page](http://minecraft.curseforge.com/mc-mods/73373-minechem/files) and download the latest release. Alternatively, you can download Minechem from the github [releases page](https://github.com/jakimfett/Minechem/releases).
+To download Minechem, visit the CurseForge [Minechem download page](http://minecraft.curseforge.com/mc-mods/73373-minechem/files) and download the latest release. Alternatively, you can download Minechem from the github [releases page](https://github.com/iopleke/Minechem/releases).
 
 Step 2: Getting Dependencies
 ========================
